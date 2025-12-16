@@ -41,11 +41,7 @@ def main():
         # Header with logo and title
     col_logo, col_title = st.columns([1, 4])
 
-    with col_logo:
-        logo_file = st.file_uploader("Upload logo", type=["png", "jpg", "jpeg"], key="logo_uploader")
-        if logo_file is not None:
-            st.image(logo_file, use_column_width=True)
-
+    
     with col_title:
                 st.markdown("## Power and Quality Monitoring System (Digital Twin)")
 
